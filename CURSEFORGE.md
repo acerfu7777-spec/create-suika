@@ -12,7 +12,7 @@ Roll past mobs in a melon shell, turn creatures into portable statues, and build
 
 How do you get a cow across a mountain? Turn it to stone, carry it home in your inventory, then wake it up in its new pen.
 
-**Create: Suika** is an unofficial Create add-on inspired by *Dr. STONE*. Start with a melon and a pair of shears. Once you have brass and a Nether Star, you can build a Medusa Device and wire it into your base.
+**Create: Suika** is an unofficial Create add-on inspired by *Dr. STONE*. It builds on the disguise mechanic of Create's Cardboard Armor, swapping the cardboard box for a melon shell you can roll around in. Start with a melon and a pair of shears. Once you have brass and a Nether Star, you can build a Medusa Device and wire it into your base.
 
 ### Your first disguise
 
