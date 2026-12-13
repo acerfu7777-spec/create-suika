@@ -23,7 +23,7 @@ You only need the **Suika Head Shell** and **Suika's Cloak**. The leggings and s
 3. Dye a fresh Leather Tunic with one Blue Dye. Combine it with Create's Cardboard Chestplate in any crafting slot to make Suika's Cloak. Use plain blue, since mixing dyes can change the shade and prevent the recipe from matching.
 4. Equip both pieces and press **Mouse 4** to curl up. Press it again to stand up. If your mouse has no side buttons, rebind **Toggle Suika Disguise** in Controls.
 
-Move to roll or hold Sneak to inch forward. Watch the suspicion meter when mobs are close. Stop moving or slip into cover before they spot you. Attacking breaks the disguise and prevents you from hiding again for five seconds.
+Move to roll or hold Sneak to inch forward. Attacking breaks the disguise and prevents you from hiding again for five seconds.
 
 **Try this with a friend** — Tap a shell on the ground with Create's Cardboard Sword to send it rolling. Left-click with an empty hand to turn it back into an item.
 
