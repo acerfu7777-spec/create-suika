@@ -2,6 +2,10 @@
 
 [English guide](CURSEFORGE.md) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-suika)
 
+> 「你也是个了不起的科学使了」
+>
+> ——千空对西瓜说
+
 Create: Suika（西瓜附属）是为《我的世界》机械动力（Create）制作的附属模组，灵感来自《Dr. STONE》的西瓜和美杜莎。你可以穿上西瓜套装滚动潜行，投掷美杜莎并控制石化范围，也可以用红石启动底座，把石化生物搬到别处再复活。
 
 [下载 1.0.1](https://github.com/acerfu7777-spec/create-suika/releases/tag/v1.0.1)

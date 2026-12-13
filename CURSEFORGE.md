@@ -6,6 +6,10 @@ Roll past mobs in a melon shell, turn creatures into portable statues, and build
 
 ## Description
 
+> “You're an amazing scientist, too.”
+>
+> — Senku to Suika
+
 How do you get a cow across a mountain? Turn it to stone, carry it home in your inventory, then wake it up in its new pen.
 
 **Create: Suika** is an unofficial Create add-on inspired by *Dr. STONE*. Start with a melon and a pair of shears. Once you have brass and a Nether Star, you can build a Medusa Device and wire it into your base.
