@@ -50,11 +50,11 @@ Players, the Ender Dragon and the Wither cannot be collected as statues. Remove 
 
 ### Other ways to release the wave
 
-- **By hand** — Right-click to start the countdown. Give yourself time to get clear.
+- **By hand** — Right-click to start the countdown. The wave follows the device while you hold it. Drop it before moving out of range.
 - **On the move** — Press Q after activation to drop the device. The wave follows the dropped item.
 - **At a distance** — Hold the device in your offhand and fire a bow or crossbow. The countdown starts at launch.
 
-The device has **1,024 durability**. Every four blocks of radius cost one point, rounded up. A radius of 16 costs four points and 17 costs five before Unbreaking. If durability runs low, the radius shrinks to fit the remaining charge.
+In 1.0.3, the device has **256 durability**. Every four blocks of radius cost one point, rounded up. A radius of 16 costs four points and 17 costs five before Unbreaking. If durability runs low, the radius shrinks to fit the remaining charge.
 
 Repair it in an anvil with Amethyst Shards while it still has charge, or use Mending. **At zero durability, the device stays intact but requires a Nether Star to work again.**
 
