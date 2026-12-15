@@ -10,7 +10,7 @@ Create: Suika（西瓜附属）是为《我的世界》机械动力（Create）�
 
 除了缩进瓜壳滚动潜行，你还可以投掷美杜莎并控制石化范围，也可以用红石启动底座，把石化生物搬到别处再复活。
 
-[下载 1.0.3](https://github.com/acerfu7777-spec/create-suika/releases/tag/v1.0.3)
+[下载最新版](https://github.com/acerfu7777-spec/create-suika/releases/latest)
 
 ## 🍉 从一个西瓜开始
 
@@ -80,6 +80,6 @@ Create: Suika（西瓜附属）是为《我的世界》机械动力（Create）�
 | 必装前置 | **Create 6.0.x**，当前整合包使用 **6.0.10** |
 | 默认伪装键 | **鼠标侧键**，可在游戏的控制设置中修改 |
 
-从 [GitHub Releases](https://github.com/acerfu7777-spec/create-suika/releases/tag/v1.0.3) 下载 `create-suika-1.0.3-neoforge-1.21.1.jar`，放进游戏实例的 `mods` 文件夹。升级时用新版 JAR 替换旧版。联机时，客户端和服务端都需要安装同版本的西瓜附属及对应的 Create。
+从 [GitHub Releases](https://github.com/acerfu7777-spec/create-suika/releases/latest) 在 Assets 中下载适用于 Minecraft 1.21.1 和 NeoForge 的模组 JAR，放进游戏实例的 `mods` 文件夹。升级时用新版 JAR 替换旧版。联机时，客户端和服务端都需要安装同版本的西瓜附属及对应的 Create。
 
 第一次体验，可以在创造模式搜索「西瓜头壳」「西瓜的斗篷」「美杜莎装置」「美杜莎底座」和「复活液」。
